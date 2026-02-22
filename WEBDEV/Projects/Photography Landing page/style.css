@@ -1,0 +1,127 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+html , body{
+width: 100%;
+height: 100%;
+}
+.main_box{
+    background: url(photo.jpg);
+    height: 100vh;
+    /* width: 100vw; */
+    background-size: cover;
+}
+.btn_one i{    
+    font-weight: 700;
+    font-size: 2vw;
+    color: white;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    cursor: pointer;
+}
+.sidebar_menu{
+    position: fixed;
+    left: -300px;
+    transition: 1s;
+    height: 100vh;
+    width: 20vw;
+    background-color: rgba(255, 255, 255, 0.096);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.555);
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.555);
+    line-height: 60px;
+    height: 10vh;
+}
+.sidebar_menu .logo a{
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    left: 20%;
+    font-weight: 800;    
+}
+.sidebar_menu .btn_two i{    
+    font-size: 2vw;
+    color: white;    
+    line-height: 60px;
+    position: absolute;
+    left: 240px;
+    /* opacity: 0; */
+    cursor: pointer;
+
+}
+.sidebar_menu .menu{
+    position: absolute;
+    color: white;
+    top:80px;
+    width: 100%;
+}
+.sidebar_menu .menu li{
+    padding: 15px 25px;
+}
+.sidebar_menu .menu a,i{
+    color: white;
+    text-decoration: none;
+}
+.sidebar_menu .menu i{
+    padding-right: 10px;
+}
+.sidebar_menu .social_media{
+    position: absolute;
+    left: 25%;
+    bottom: 5%;    
+}
+.sidebar_menu .social_media i{
+    color: rgba(255, 255, 255, 0.404);
+}
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.555);
+    transform: scale(1.25);
+    margin-left:2vw;    
+    transition: 0.5s;  
+    width: 16vw;    
+}
+.sidebar_menu .logo:hover{
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.555);
+    transform: scale(1.25);
+    margin-left:2vw;    
+    transition: 0.5s;  
+    width: 16vw;  
+}
+
+.btn_one i:hover{
+    font-size: 3vw;    
+    transition: 0.5s;
+}
+.sidebar_menu .btn_two i:hover{
+    font-size: 3vw;    
+    rotate:360deg;
+    transition: 0.5s;
+}
+.sidebar_menu .social_media i:hover{
+    color: rgb(255, 255, 255);    
+    transform: scale(1.75); /* ye icons ka size bra krnay k liye hai*/
+    padding: 0 1vw;
+    rotate:90deg;
+    transition: 0.5s;
+} 
+
+#check:checked ~ .sidebar_menu{
+    left: 0;
+    transition: 1s;
+    rotate: 360deg;
+}
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
+
+

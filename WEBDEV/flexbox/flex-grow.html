@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            border: 2px solid black;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            color: black;
+            background-color: aqua;
+
+        }
+
+        #container {
+            border: 2px solid black;
+            display: flex;
+            height: 500px;
+            width: 1000px;
+            flex-wrap: wrap;
+        }
+
+        .box3 {
+            /* flex-grow: 1; */
+            /* flex-shrink: 0; */
+            flex-basis: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div id="box">box 1</div>
+        <div id="box">box 2</div>
+         <div class="box3" id="box">box 3</div>
+    </div>
+</body>
+
+</html>

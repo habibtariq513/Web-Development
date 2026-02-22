@@ -1,0 +1,31 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html , body{
+width: 100%;
+height: 100%;
+}
+#container{
+    border: 2px solid black;
+    background-color: azure;
+    height: 300px;
+    width: 600px;
+    display: grid;
+/*----------------------------------------------- grid template row n columns-------------------------------*/
+    grid-template-rows: 70px 70px   ;
+    grid-template-columns: 200px 200px 200px;
+    /* grid-template-columns: auto auto ; wo don't prefer AUTO in mostly cases as AUTO's actual mean is to
+     divide the space that is left after the content wrritten    */
+    
+}
+.item{
+    border: 2px solid black;
+    background-color: aqua;
+    color: black;
+    text-align: center;
+    /* height: 50px; */
+    /* width: 100px; */
+
+}

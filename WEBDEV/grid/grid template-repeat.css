@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#container {
+    border: 2px solid black;
+    background-color: azure;
+    height: 300px;
+    width: 600px;
+    display: grid;
+    /*----------------------------------------------- grid template row n columns-------------------------------
+    hum repeat k ander jitni bhi value dain gay wo utnay rows ya columns bna de ga
+    the purpose of repeat is to divide equal space accross all items and 1fr means         */
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(6, 1fr);
+
+
+}
+
+.item {
+    border: 2px solid black;
+    background-color: aqua;
+    color: black;
+    text-align: center;
+    height: 50px;
+    width: 100px;
+
+}

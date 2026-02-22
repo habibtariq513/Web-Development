@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        html , body{
+        width: 100%;
+        height: 100%;
+        }
+        #parent{
+            height: 500px;
+            width: 600px;
+            background-color: royalblue;
+
+        }
+        #child{
+            height:50vh;/*VH height k sat istamaal hota hai is ki abbrevation hai VIEW PORT HAIGHT or ye poori 
+            screen k according HEIGHT leta hai or screen choti bari krnay se div ki height automatically choti bari ho 
+            jaey gi*/
+            width: 50vw;/*VW width k sat istamaal hota hai is ki abbrevation hai VIEW PORT WIDTH or ye poori 
+            screen k according WIDTH leta hai or screen choti bari krnay se div ki width automatically choti bari ho 
+            jaey gi*/
+            background-color:crimson;
+            font-size: 50px;
+            
+        }
+        h1{
+            font-size: 0.5em; /*EM actually em is specifically for FONT SIZE or jitna font size parent ma defined
+            ho ga us se or jitna EM k sath diya jaey ga child div ko to jitna chils div ko diya gya hai wo parent 
+            ma defined font size se multiply ho jaey ga*/
+        }
+        h2{
+            font-size: 1em;
+        }
+        h3{
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+         <div id="child"> 
+            <h1> H1 </h1>
+            <h2> H2 </h2>
+            <h3> H3</h3>
+         </div>
+    </div>
+</body>
+</html>

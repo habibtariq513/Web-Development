@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        html , body{
+        width: 100%;
+        height: 100%;
+        }
+        #box{
+            background-color: lightseagreen;
+            height: 300px;
+            width: 300px;
+            position: absolute;
+            animation-name: move;
+            animation-duration: 2s;
+            animation-delay: 1s;
+            animation-fill-mode: forwards;
+            animation-timing-function: cubic-bezier(.05,.91,.25,.18);/*  CUBIC BEIZER ek website hai us ko is k,liye use kr sktay hain*/
+            
+            
+        }
+        @keyframes move{
+            0%{
+                left: 0;
+                top: 0;
+                background-color: lightseagreen;
+                rotate: 0deg;
+            }
+            50%{
+                left: 76%;
+                background-color: black;                
+                top: 0;
+                rotate: 360deg;
+                border-radius: 0px;
+            }
+            100%{
+                left: 76%;
+                top: 50%;
+                background-color: salmon;
+                rotate: 360deg;
+                border-radius: 100px;
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>

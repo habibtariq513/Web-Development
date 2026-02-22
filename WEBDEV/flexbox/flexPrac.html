@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        html , body{
+        width: 100%;
+        height: 100%;
+        }
+        #parent{
+            background-color: rgb(143, 210, 236);
+            height: 100%;
+            width: 100%;
+            display: flex;
+            align-items:center ;     
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+        #child1{
+            background-color: rebeccapurple;
+            height: 300px;
+            width: 400px;
+            border: 5px solid black;
+        }
+        #child2{
+            background-color: rebeccapurple;
+            height: 300px;
+            width: 400px;
+            border: 5px solid black;
+        }
+        #child3{
+            background-color: rebeccapurple;
+            height: 300px;
+            width: 400px;
+            border: 5px solid black;
+        }
+        @media (max-width:800px) {
+            #child1{
+            background-color: lightgreen;
+            border-radius: 50%;
+            border: 5px lightslategray;
+        }
+        #child2{
+            background-color: lightgreen;
+            border-radius: 50%;
+            border: 5px lightslategray;
+        }
+        }
+
+    </style>
+</head>
+<body>
+    <div id="parent">
+         <div id="child1"></div>
+         <div id="child2"></div>
+         <div id="child3"></div>
+
+    </div>
+</body>
+</html>
